@@ -15,4 +15,6 @@
 # 第三周
 * 半加器     輸入 a,b
 *          輸出sum,carry(進位)
+* 全加器     輸入a,b,c
+*          輸出sum,carry    
 
