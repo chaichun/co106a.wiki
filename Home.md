@@ -12,7 +12,7 @@
 * git commit -m "finish ?.hdl"
 * git push origin master
 ---------------------------------------
-#第三周
-*半加器     輸入 a,b
+# 第三周
+* 半加器     輸入 a,b
 *          輸出sum,carry(進位)
 
